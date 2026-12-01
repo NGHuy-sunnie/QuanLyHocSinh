@@ -1,0 +1,16 @@
+D:\19_Nguyễn Doãn Huy\NguyenDoanHuy\NguyenDoanHuy\bin\Debug\net10.0\NguyenDoanHuy.exe
+D:\19_Nguyễn Doãn Huy\NguyenDoanHuy\NguyenDoanHuy\bin\Debug\net10.0\NguyenDoanHuy.deps.json
+D:\19_Nguyễn Doãn Huy\NguyenDoanHuy\NguyenDoanHuy\bin\Debug\net10.0\NguyenDoanHuy.runtimeconfig.json
+D:\19_Nguyễn Doãn Huy\NguyenDoanHuy\NguyenDoanHuy\bin\Debug\net10.0\NguyenDoanHuy.runtimeconfig.dev.json
+D:\19_Nguyễn Doãn Huy\NguyenDoanHuy\NguyenDoanHuy\bin\Debug\net10.0\NguyenDoanHuy.dll
+D:\19_Nguyễn Doãn Huy\NguyenDoanHuy\NguyenDoanHuy\bin\Debug\net10.0\NguyenDoanHuy.pdb
+D:\19_Nguyễn Doãn Huy\NguyenDoanHuy\NguyenDoanHuy\obj\Debug\net10.0\NguyenDoanHuy.GeneratedMSBuildEditorConfig.editorconfig
+D:\19_Nguyễn Doãn Huy\NguyenDoanHuy\NguyenDoanHuy\obj\Debug\net10.0\NguyenDoanHuy.AssemblyInfoInputs.cache
+D:\19_Nguyễn Doãn Huy\NguyenDoanHuy\NguyenDoanHuy\obj\Debug\net10.0\NguyenDoanHuy.AssemblyInfo.cs
+D:\19_Nguyễn Doãn Huy\NguyenDoanHuy\NguyenDoanHuy\obj\Debug\net10.0\NguyenDoanHuy.csproj.CoreCompileInputs.cache
+D:\19_Nguyễn Doãn Huy\NguyenDoanHuy\NguyenDoanHuy\obj\Debug\net10.0\NguyenDoanHuy.dll
+D:\19_Nguyễn Doãn Huy\NguyenDoanHuy\NguyenDoanHuy\obj\Debug\net10.0\refint\NguyenDoanHuy.dll
+D:\19_Nguyễn Doãn Huy\NguyenDoanHuy\NguyenDoanHuy\obj\Debug\net10.0\NguyenDoanHuy.pdb
+D:\19_Nguyễn Doãn Huy\NguyenDoanHuy\NguyenDoanHuy\obj\Debug\net10.0\NguyenDoanHuy.genruntimeconfig.cache
+D:\19_Nguyễn Doãn Huy\NguyenDoanHuy\NguyenDoanHuy\obj\Debug\net10.0\ref\NguyenDoanHuy.dll
+D:\19_Nguyễn Doãn Huy\NguyenDoanHuy\NguyenDoanHuy\obj\Debug\net10.0\NguyenDo.C8D3B639.Up2Date
